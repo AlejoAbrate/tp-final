@@ -1,0 +1,107 @@
+[
+  {
+    "ContainingType": "backendcriptos.Controllers.transaccionesController",
+    "Method": "Billetera",
+    "RelativePath": "transacciones/Billetera",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "backendcriptos.Controllers.transaccionesController",
+    "Method": "CrearCompra",
+    "RelativePath": "transacciones/compra",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "transaccion",
+        "Type": "backendcriptos.Models.transacciones",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "backendcriptos.Controllers.transaccionesController",
+    "Method": "Detalles",
+    "RelativePath": "transacciones/detalles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "backendcriptos.Controllers.transaccionesController",
+    "Method": "Editar",
+    "RelativePath": "transacciones/editar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "transaccion",
+        "Type": "backendcriptos.Models.transacciones",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "backendcriptos.Controllers.transaccionesController",
+    "Method": "Delete",
+    "RelativePath": "transacciones/eliminar/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "backendcriptos.Controllers.transaccionesController",
+    "Method": "Historial",
+    "RelativePath": "transacciones/historial",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "backendcriptos.Controllers.transaccionesController",
+    "Method": "CrearVenta",
+    "RelativePath": "transacciones/venta",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "transaccion",
+        "Type": "backendcriptos.Models.transacciones",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

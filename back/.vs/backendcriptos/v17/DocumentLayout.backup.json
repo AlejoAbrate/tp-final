@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|c:\\users\\usuario\\source\\repos\\saso-0\\tpfinalcriptobros\\backendcriptos\\backendcriptos\\controllers\\transaccionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|solutionrelative:backendcriptos\\controllers\\transaccionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|c:\\users\\usuario\\source\\repos\\saso-0\\tpfinalcriptobros\\backendcriptos\\backendcriptos\\models\\billetera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|solutionrelative:backendcriptos\\models\\billetera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Migrations\\20260623005256_Copado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backendcriptos\\Migrations\\20260623005256_Copado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|c:\\users\\usuario\\source\\repos\\saso-0\\tpfinalcriptobros\\backendcriptos\\backendcriptos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|solutionrelative:backendcriptos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Migrations\\20260622231206_pepe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backendcriptos\\Migrations\\20260622231206_pepe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|c:\\users\\usuario\\source\\repos\\saso-0\\tpfinalcriptobros\\backendcriptos\\backendcriptos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18181ED1-A63E-4FBB-9981-3299DB5745A3}|backendcriptos\\backendcriptos.csproj|solutionrelative:backendcriptos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260623005256_Copado.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Migrations\\20260623005256_Copado.cs",
+              "RelativeDocumentMoniker": "backendcriptos\\Migrations\\20260623005256_Copado.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Migrations\\20260623005256_Copado.cs",
+              "RelativeToolTip": "backendcriptos\\Migrations\\20260623005256_Copado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T00:52:56.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Billetera.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Models\\Billetera.cs",
+              "RelativeDocumentMoniker": "backendcriptos\\Models\\Billetera.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Models\\Billetera.cs",
+              "RelativeToolTip": "backendcriptos\\Models\\Billetera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T00:52:01.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Program.cs",
+              "RelativeDocumentMoniker": "backendcriptos\\Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Program.cs",
+              "RelativeToolTip": "backendcriptos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T23:14:02.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260622231206_pepe.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Migrations\\20260622231206_pepe.cs",
+              "RelativeDocumentMoniker": "backendcriptos\\Migrations\\20260622231206_pepe.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Migrations\\20260622231206_pepe.cs",
+              "RelativeToolTip": "backendcriptos\\Migrations\\20260622231206_pepe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T23:12:06.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "transaccionesController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Controllers\\transaccionesController.cs",
+              "RelativeDocumentMoniker": "backendcriptos\\Controllers\\transaccionesController.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Controllers\\transaccionesController.cs",
+              "RelativeToolTip": "backendcriptos\\Controllers\\transaccionesController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAFAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T23:02:15.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "backendcriptos\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\saso-0\\TpFinalCriptobros\\backendcriptos\\backendcriptos\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "backendcriptos\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T22:52:55.918Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
